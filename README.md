@@ -1,0 +1,2 @@
+# JavaScript-Repo
+Learning JavaScript
